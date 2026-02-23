@@ -407,4 +407,5 @@ def generate_pairs():
     return render_template_string(HTML_TEMPLATE, pair_result=pair_result)
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    #app.run(debug=True)
+    app.run(host='0.0.0.0', port=5590, debug=True)
